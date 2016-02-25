@@ -18,4 +18,4 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 -Collapsing Vertices
 
--Configuration
+-[Tool Configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration)
