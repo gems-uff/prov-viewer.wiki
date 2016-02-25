@@ -200,7 +200,9 @@ An example using these variables is presented below where activity vertices with
 
 # Automatic Configuration
 
-Prov Viewer also has a feature for automatic detection and configuration for each edge type and color scheme according to the graph being used. These features are available through the interface in the Options menu.
+Prov Viewer also has a feature for automatic detection and configuration for each **edge type** and **color scheme** according to the graph being used. These features are available through the interface in the **Options** menu.
+
+![Automatic Configuration Menu](https://www.dropbox.com/s/wd6skbj9fad3k5d/Configuration_Option_Menu.png?dl=0)
  
 ## 6.1	Automatic Edge Detection
 
