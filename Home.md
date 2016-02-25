@@ -6,11 +6,11 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 -Installation
 
--Interface
+-[Interface](https://github.com/gems-uff/prov-viewer/wiki/Interface)
 
 -Graph File
 
--Graph Merge
+-[Graph Merge](https://github.com/gems-uff/prov-viewer/wiki/Graph-Merge)
 
 -Graph Layouts
 
