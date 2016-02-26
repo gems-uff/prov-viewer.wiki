@@ -92,9 +92,11 @@ An example using these variables is presented below.
 
 The Color Scheme component contains a list of all schemes that can be used during the analysis. Each scheme is defined by the “attribute” field, which is the desired vertex attribute to be analyzed, the “class”, which is the class name that the scheme is based upon, the “values” field which contains additional space separated information that are used depending on the selected “class”, and “goodvalue” and “badvalue”, which are used as limiters for certain types of schemes. 
 
-- **attribute**: The name of the attribute to be analyzed in the vertices.
+- **attribute**: the name of the attribute to be analyzed in the vertices.
 
 - **class**: the name of the schema to be used. 
+
+- **values**: this parameter is used by some of the color schemes. Please consult which _color schema_ property uses this optional parameter.
 
 - **goodvalue**: the value limiter to compose the colors (green). This field is optional and if not informed, the tool will use the maximum value for the attribute.
 
