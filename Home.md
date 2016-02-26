@@ -4,7 +4,7 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 - **Introduction**
 
-- **Installation**
+- **[Installation](https://github.com/gems-uff/prov-viewer/wiki/Installation)**
 
 - **[Interface](https://github.com/gems-uff/prov-viewer/wiki/Interface)**
 
@@ -14,7 +14,7 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 - **[Graph Layouts](https://github.com/gems-uff/prov-viewer/wiki/Graph-Layouts)**
 
-- **Attribute Status / Color Schemes**
+- **[Attribute Status / Color Schemes](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status---Color-Schemes)**
 
 - **Collapsing Vertices**
 
