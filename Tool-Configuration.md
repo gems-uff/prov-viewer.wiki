@@ -1,14 +1,14 @@
 Prov Viewer uses a configuration file to configure the tool in order to understand the provenance data semantics and adapt it to the domain peculiarities. This is accomplished by creating a XML file based on the configuration schema of Prov Viewer (config.xsd) . The configuration schema can be divided into five components, which is explained in the following subsections: 
 
-1.	Layout Variables
+1. Layout Variables
 
-2.	Edge Type
+2. Edge Type
 
-3.	Color Scheme
+3. Color Scheme
 
-4.	Vertex Stroke
+4. Vertex Stroke
 
-5.	Activity Color
+5. Activity Color
 
 # Layout Variables
 
@@ -36,25 +36,25 @@ The Layout Variables comprise of attributes to configure the tool when using the
 
 An example using these variables is presented below.
 
-`<default_layout>SpatialLayout</default_layout>`
+	<default_layout>SpatialLayout</default_layout>
 
-`<layoutAxis_X>ObjectPosition_X</layoutAxis_X>`
+	<layoutAxis_X>ObjectPosition_X</layoutAxis_X>
 
-`<layoutAxis_Y>ObjectPosition_Z</layoutAxis_Y>`
+	<layoutAxis_Y>ObjectPosition_Z</layoutAxis_Y>
 
-`<imageLocation>/images/AngrybotsMap.png</imageLocation>`
+	<imageLocation>/images/AngrybotsMap.png</imageLocation>
 
-`<imageOffset_X>2.247497</imageOffset_X>`
+	<imageOffset_X>2.247497</imageOffset_X>
 
-`<imageOffset_Y>-48.11044</imageOffset_Y>`
+	<imageOffset_Y>-48.11044</imageOffset_Y>
 
-`<spatialLayoutPosition>113.404</spatialLayoutPosition>`
+	<spatialLayoutPosition>113.404</spatialLayoutPosition>
 
-`<zoomLevel>0</zoomLevel>`
+	<zoomLevel>0</zoomLevel>
 
-`<temporalLayoutbackbone>Player</temporalLayoutbackbone>`
+	<temporalLayoutbackbone>Player</temporalLayoutbackbone>
 
-`<temporalLayoutscale>1.0</temporalLayoutscale>`
+	<temporalLayoutscale>1.0</temporalLayoutscale>
 
 # Edge Types
 
@@ -68,25 +68,25 @@ The Edge Type component contains the list of all relationship types in the prove
 
 An example using these variables is presented below.
 
-`<edgetype>`
+	<edgetype>
 
-	`<edge>Credits</edge>`
+	   <edge>Credits</edge>
 
-	`<edgestroke>MEAN</edgestroke>`
+	   <edgestroke>MEAN</edgestroke>
 
-	`<collapsefunction>SUM</collapsefunction>`
+	   <collapsefunction>SUM</collapsefunction>
 
-`</edgetype>`
+	</edgetype>
 
-`<edgetype>`
+	<edgetype>
 
-	`<edge>Aid</edge>`
+	   <edge>Aid</edge>
 
-	`<edgestroke>MAX</edgestroke>`
+	   <edgestroke>MAX</edgestroke>
 
-	`<collapsefunction>AVERAGE</collapsefunction>`
+	   <collapsefunction>AVERAGE</collapsefunction>
 
-`</edgetype>`
+	</edgetype>
 
 # Color Schemes
 
@@ -102,25 +102,25 @@ The Color Scheme component contains a list of all schemes that can be used durin
 
 An example using these variables is presented below.
 
-`<colorscheme>`
+	<colorscheme>
 
-`<attribute>Morale</attribute>`
+	   <attribute>Morale</attribute>
 
-`<class>ActivityScheme</class>`
+	   <class>ActivityScheme</class>
 
-`</colorscheme>`
+	</colorscheme>
 
-`<colorscheme>`
+	<colorscheme>
 
-`<attribute>Hours</attribute>`
+	   <attribute>Hours</attribute>
 
-`<class>ActivityInvertedScheme</class>`
+	   <class>ActivityInvertedScheme</class>
 
-`<goodvalue>0</goodvalue>`
+	   <goodvalue>0</goodvalue>
 
-`<badvalue>16</badvalue>`
+	   <badvalue>16</badvalue>
 
-`</colorscheme>`
+	</colorscheme>
 
 Prov Viewer has seventeen different classes available for color schemes that evaluate an attribute and return the vertex color. These classes vary in vertex types (activity or entity) and how the color is calculated. However they are all based on an abstract color scheme class, allowing users to create new schemes. For new schemes, it is necessary to implement two functions (the abstract call and color functions) and place the class in the same folder as the other schemes in order to allow Prov Viewer to automatically identify the scheme and use it when called. The current available schemes are:
 
@@ -168,13 +168,13 @@ The Vertex Stroke component designates a list of values for specific attributes 
 
 An example using these variables is presented below where vertices with the attribute “Task” and value “Idle” have dotted border.
 
-`<vertexstroke>`
+	<vertexstroke>
 
-	`<attribute>Task</attribute>`
+	   <attribute>Task</attribute>
 
-	`<values>Idle Fired Promotion Training Hired</values>`
+	   <values>Idle Fired Promotion Training Hired</values>
 
-`</vertexstroke>`
+	</vertexstroke>
 
 # Activity Color
 
@@ -188,15 +188,15 @@ The Activity Color component is similar to Vertex Stroke component but more rest
 
 An example using these variables is presented below where activity vertices with the attribute “Task” and value “Idle” have pink color.
 
-`<activitycolor>`
+	<activitycolor>
 
-	`<attribute>Task</attribute>`
+	   <attribute>Task</attribute>
 
-	`<value>Idle</value>`
+	   <value>Idle</value>
 
-	`<vercolor><r>238</r><g>180</g><b>180</b></vercolor>`
+	   <vercolor><r>238</r><g>180</g><b>180</b></vercolor>
 
-`</activitycolor>`
+	</activitycolor>
 
 # Automatic Configuration
 
