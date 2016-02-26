@@ -2,20 +2,20 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 # Prov Viewer's Documentation
 
--Introduction
+- **Introduction**
 
--Installation
+- **Installation**
 
--[Interface](https://github.com/gems-uff/prov-viewer/wiki/Interface)
+- **[Interface](https://github.com/gems-uff/prov-viewer/wiki/Interface)**
 
--Graph File
+- **Graph File**
 
--[Graph Merge](https://github.com/gems-uff/prov-viewer/wiki/Graph-Merge)
+- **[Graph Merge](https://github.com/gems-uff/prov-viewer/wiki/Graph-Merge)**
 
--Graph Layouts
+- **[Graph Layouts](https://github.com/gems-uff/prov-viewer/wiki/Graph-Layouts)**
 
--Attribute Status / Color Schemes
+- **Attribute Status / Color Schemes**
 
--Collapsing Vertices
+- **Collapsing Vertices**
 
--[Tool Configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration)
+- **[Tool Configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration)**
