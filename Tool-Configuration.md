@@ -102,6 +102,10 @@ The Color Scheme component contains a list of all schemes that can be used durin
 
 - **badvalue**: the value limiter to compose the colors (red). This field is optional and if not informed, the tool will use the minimum value for the attribute.
 
+- **restrictedAttribute**: parameter used by the _Restricted_ property. Only evaluates **_attribute_** if the vertex also has **_restrictedAttribute_** with value being equal to **_restrictedValue_**.
+
+- **restrictedValue**: parameter used by the _Restricted_ property.
+
 An example using these variables is presented below.
 
 	<colorscheme>
