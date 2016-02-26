@@ -12,7 +12,7 @@ Prov Viewer uses a configuration file to configure the tool in order to understa
 
 # Layout Variables
 
-The Layout Variables comprise of attributes to configure the tool when using the Temporal or Spatial layout. Currently there are 10 variables in the configuration schema:
+The Layout Variables comprise of attributes to configure the tool when using the [Temporal or Spatial layout](https://github.com/gems-uff/prov-viewer/wiki/Graph-Layouts). Currently there are 10 variables in the configuration schema:
 
 - **default_layout**: This configures the tool to use the selected layout as the default when starting the tool. Acceptable values: SpatialLayout, TemporalLayout, FRRLayout, FRLayout2, CircleLayout, ISOMLayout, and KKLayout.
 
@@ -90,7 +90,7 @@ An example using these variables is presented below.
 
 # Color Schemes
 
-The Color Scheme component contains a list of all schemes that can be used during the analysis. Each scheme is defined by the “attribute” field, which is the desired vertex attribute to be analyzed, the “class”, which is the class name that the scheme is based upon, the “values” field which contains additional space separated information that are used depending on the selected “class”, and “goodvalue” and “badvalue”, which are used as limiters for certain types of schemes. 
+The [Color Scheme](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status---Color-Schemes) component contains a list of all schemes that can be used during the analysis. Each scheme is defined by the “attribute” field, which is the desired vertex attribute to be analyzed, the “class”, which is the class name that the scheme is based upon, the “values” field which contains additional space separated information that are used depending on the selected “class”, and “goodvalue” and “badvalue”, which are used as limiters for certain types of schemes. 
 
 - **attribute**: the name of the attribute to be analyzed in the vertices.
 
