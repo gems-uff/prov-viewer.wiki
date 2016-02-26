@@ -1,18 +1,18 @@
 ![Interface](https://cloud.githubusercontent.com/assets/5375876/13335120/1adc80f4-dbee-11e5-8945-c2fc829c52e3.png)
 
-# 1	Menus
+# Menus
 
-## 1.1	File
+## File
 
 ![File Menu](https://cloud.githubusercontent.com/assets/5375876/13335126/1b07318c-dbee-11e5-8cf6-ef1d522b4ab1.png)
  
--**Open Config File**: (File Selection) Open the XML file containing the Configuration properties for the tool.
+- **Open Config File**: (File Selection) Open the XML file containing the Configuration properties for the tool.
 
--**Open Graph File**: (File Selection) Open the file containing the graph. Graph files must use the tool's input.xsd format or PROV-N format. Refer to Graph File section for more details.
+- **Open Graph File**: (File Selection) Open the file containing the graph. Graph files must use the tool's input.xsd format or PROV-N format. Refer to Graph File section for more details.
 
--**Exit**: Closes the application
+- **Exit**: Closes the application
 
-## 1.2	Options
+## Options
 
 ![Options Menu](https://cloud.githubusercontent.com/assets/5375876/13335122/1b05fb64-dbee-11e5-8bbc-679af6013cca.png)
  
@@ -28,7 +28,7 @@
 
 - **Display Time**: (Toggle) Display timestamps
 
-## 1.3	Merge
+## Merge
 
 ![Merge Menu](https://cloud.githubusercontent.com/assets/5375876/13335124/1b06549c-dbee-11e5-9af3-365d8102abe9.png)
  
@@ -36,7 +36,7 @@
 
 - **Export Graph**:  Exports the displayed graph to an XML file and PROV-N file.
 
-## 1.4	Temporal Scale
+## Temporal Scale
 
 ![Temporal Scale Menu](https://cloud.githubusercontent.com/assets/5375876/13335125/1b06772e-dbee-11e5-991d-101abaee8631.png)
  
@@ -50,7 +50,7 @@
 
 - **Week**: Change the scale to week on the Temporal Filter and Temporal Layout
 
-## 2	Buttons
+## Buttons
  
 ![Interface Buttons](https://cloud.githubusercontent.com/assets/5375876/13335121/1af4486a-dbee-11e5-9eea-75b5da112c68.png)
 
@@ -90,7 +90,7 @@
 
 - **Edge Style**: Change the edge curvature to be a straight line (Line) or curved (QuadCurve).
 
-## 3	Graph Display
+## Graph Display
 
 ![Graph Display](https://cloud.githubusercontent.com/assets/5375876/13335123/1b064e48-dbee-11e5-8792-c7fa1a99cad7.png)
  
