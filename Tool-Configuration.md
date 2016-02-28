@@ -128,7 +128,7 @@ An example using these variables is presented below.
 
 	</colorscheme>
 
-Prov Viewer has seventeen different classes available for color schemes that evaluate an attribute and return the vertex color. These classes vary in vertex types (activity or entity) and how the color is calculated. However they are all based on an abstract color scheme class, allowing users to create new schemes. For new schemes, it is necessary to implement two functions (the abstract call and color functions) and place the class in the same folder as the other schemes in order to allow Prov Viewer to automatically identify the scheme and use it when called. The current available schemes are:
+Prov Viewer has sixteen different classes available for color schemes that evaluate an attribute and return the vertex color. These classes vary in vertex types (activity or entity) and how the color is calculated. However they are all based on an abstract color scheme class, allowing users to create new schemes. For new schemes, it is necessary to implement two functions (the abstract call and color functions) and place the class in the same folder as the other schemes in order to allow Prov Viewer to automatically identify the scheme and use it when called. The current available schemes are:
 
 1.	ActivityInvertedRestrictedScheme
 
@@ -162,7 +162,6 @@ Prov Viewer has seventeen different classes available for color schemes that eva
 
 16.	VertexPainter
 
-17.	WeekendScheme
 
 # Vertex Stroke
 
