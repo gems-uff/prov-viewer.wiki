@@ -3,7 +3,7 @@ Prov Viewer provides a vertex collapse feature to aid in the analysis of the gra
 The summarize vertex has its size and shape based on the original vertices. If all the vertices belong to the same type, then the summarized vertex will use the same shape. However, if there is an _agent vertex_ in the collapsed group, then the summarized vertex shape will be of an _agent vertex_. Otherwise (if there are _activities_ and _entities vertices_) the shape will be of an _activity vertex_. The size of the collapsed vertex is related to the number of vertices that composes the summarized vertex. The more vertices in the collapse group, the bigger the resulting summarized vertex will be.
 
 # Vertex Summarization
-The summarized information is displayed as follow: For String values, it shows all different values separated by a comma (e.g., String_Value1, String_Value2, String_Value3). For attributes with numeric values in a collapse group composed of two vertices, the tool shows the average value for that attribute followed by the minimum and maximum values. Otherwise (collapse group containing more than two vertices), the tool displays the average value followed by the five-number summary (minimum value, 1st quartile, median, 3rd quartile, maximum value). The figures below illustrate the tooltip for a single vertex, for two vertices, and for more than two vertices:
+The summarized information is displayed as follow: For String values, it shows all different values separated by a comma (e.g., String_Value1, String_Value2, String_Value3). For attributes with numeric values in a collapse group composed of two vertices, Prov Viewer shows the average value for that attribute followed by the minimum and maximum values. Otherwise (collapse group containing more than two vertices), it displays the average value followed by the five-number summary (minimum value, 1st quartile, median, 3rd quartile, maximum value). The figures below illustrate the tooltip for a single vertex, for two vertices, and for more than two vertices:
 
 
 ![Vertex Tooltip](https://cloud.githubusercontent.com/assets/5375876/13535651/1c850278-e21a-11e5-87a4-a9842f2703f7.png) 
@@ -14,7 +14,7 @@ The summarized information is displayed as follow: For String values, it shows a
  
 
 # Edge Summarization
-Similar edges (i.e., same type) that have the same target and type are also grouped together when collapsing vertices. The collapsed edge’s information (i.e., color, thickness, and value) is computed by summing or averaging the values of the participating edges, depending on their type. For example, Prov Viewer can use the sum function for edges representing expenses and the average function for edges representing percentage. However, the user needs to parameterize each edge. Otherwise the tool will always use the default sum function.  The figure below shows an example of collapsing edges that occurred when collapsing two different groups of vertices. Note that the colors for each edge changed after the collapse due to the new maximum value (from the sum of the collapsed edges).
+Similar edges (i.e., same type) that have the same target and type are also grouped together when collapsing vertices. The collapsed edge’s information (i.e., color, thickness, and value) is computed by summing or averaging the values of the participating edges, depending on their type. For example, Prov Viewer can use the sum function for edges representing expenses and the average function for edges representing percentage. However, the user needs to parameterize each edge. Otherwise, Prov Viewer will always use the default sum function.  The figure below shows an example of collapsing edges that occurred when collapsing two different groups of vertices. Note that the colors for each edge changed after the collapse due to the new maximum value (from the sum of the collapsed edges).
 
 ![Edge Summarization](https://cloud.githubusercontent.com/assets/5375876/13535646/1c713be4-e21a-11e5-8a72-bb5fc4bcec54.png)
  
@@ -47,7 +47,7 @@ Do the following steps in order to use the manual collapse function:
 4. (Optional) In order to undo a collapse, select the desired collapsed vertex and press the **Expand** button in the interface
 
 # Temporal Filter
-The tool also offers another simple vertex filter based on temporal information. The user defines the desired temporal range (e.g., start time and end time) for visualization and the tool hides all vertices that are outside the selected range. The figure below shows an example of the temporal filter, hiding vertices from the original graph (left) with time (which can be seen by the rows) greater than four and lesser than two.
+Prov Viewer also offers another simple vertex filter based on temporal information. The user defines the desired temporal range (e.g., start time and end time) for visualization and it hides all vertices that are outside the selected range. The figure below shows an example of the temporal filter, hiding vertices from the original graph (left) with time (which can be seen by the rows) greater than four and lesser than two.
 
 
 ![Temporal Filter Example](https://cloud.githubusercontent.com/assets/5375876/13535652/1c8bfa88-e21a-11e5-8162-17ba1b124a57.png) 
