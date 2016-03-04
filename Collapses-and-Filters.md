@@ -45,6 +45,7 @@ Do the following steps in order to use the manual collapse function:
 3. Press the **Collapse** button in the interface
 
 4. (Optional) In order to undo a collapse, select the desired collapsed vertex and press the **Expand** button in the interface
+
 # Temporal Filter
 The tool also offers another simple vertex filter based on temporal information. The user defines the desired temporal range (e.g., start time and end time) for visualization and the tool hides all vertices that are outside the selected range. The figure below shows an example of the temporal filter, hiding vertices from the original graph (left) with time (which can be seen by the rows) greater than four and lesser than two.
 
