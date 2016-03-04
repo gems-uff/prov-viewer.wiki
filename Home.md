@@ -8,7 +8,7 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 - **[Interface](https://github.com/gems-uff/prov-viewer/wiki/Interface)**
 
-- **Graph File**
+- **[Graph File](https://github.com/gems-uff/prov-viewer/wiki/Graph-File)**
 
 - **[Graph Merge](https://github.com/gems-uff/prov-viewer/wiki/Graph-Merge)**
 
