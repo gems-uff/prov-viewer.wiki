@@ -2,7 +2,7 @@ Prov Viewer currently supports two formats for loading graphs: The tool's own XM
 
 # XML
 
-Prov Viewer reads and writes graphs using its own proprietary XML Schema ([input.xsd](https://raw.github.com/gems-uff/prov-viewer/master/src/main/resources/input.xsd)). The XML schema is divided in 2 components: a list of vertices and a list of edges. 
+Prov Viewer reads and writes graphs using its own proprietary XML Schema ([input.xsd](https://github.com/gems-uff/prov-viewer/blob/master/src/main/resources/Graph/input.xsd)). The XML schema is divided in 2 components: a list of vertices and a list of edges. 
 
 ##Vertex list
 
@@ -46,83 +46,44 @@ Prov Viewer reads and writes graphs using its own proprietary XML Schema ([input
 An example using the input schema is as follows:
 
 	<vertex>
-
 		<id>ag01</id>
-
 		<type>Agent</type>
-
 		<label>Joao</label>
-
 		<date>0</date>
-
 		<attributes>
-
 			<attribute>
-
 				<name>Level</name>
-
 				<value>1</value>
-
 			</attribute>
-
 			<attribute>
-
 				<name>Job</name>
-
 				<value>Senior</value>
-
 			</attribute>
-
 		</attributes>
-
 	</vertex>
-
 	<vertex>
-
 		<id>ac01</id>
-
 		<type>Activity</type>
-
 		<label>Action</label>
-
 		<date>1</date>
-
 		<attributes>
-
 			<attribute>
-
 				<name>Role</name>
-
 				<value>Manager</value>
-
 			</attribute>
-
 			<attribute>
-
 				<name>Task</name>
-
 				<value>Aid Programmers</value>
-
 			</attribute>
-
 		</attributes>
-
 	</vertex>
-
 	<edge>
-
 		<id>e01</id>
-
 		<type>Neutral</type>
-
 		<label>wasAssociatedWith</label>
-
 		<value>0</value>
-
 		<sourceid>ac01</sourceid>
-
 		<targetid>ag01</targetid>
-
 	</edge>
 
 # PROV-N
