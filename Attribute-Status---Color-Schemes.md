@@ -35,7 +35,7 @@ All color schemes evaluates a single attribute and uses the following parameters
 
 # Color Schemes Properties
 
-The color schemes properties available in the tool are described below. A color schema can have more than one property. Please refer to the [Configuration Section](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#color-schemes) for the combinations available in the tool.
+The color schemes properties available in Prov Viewer are described below. A color schema can have more than one property. Please refer to the [Configuration Section](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#color-schemes) for the combinations available in Prov Viewer.
 
 -  **Default Schema**: This schema is the default visualization schema and colors vertices using the _PROV_ property.  Furthermore, it consults with the optional [Activity Color configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#activity-color) to color all activities with the enumerated labels to their respective colors. Please refer to the _Configuration_ Section for more information.
 -  **Default Vertex Schema**: This schema colors vertices from the **Activity** and **Entity** types. This schema is used by Prov Viewer during _automatic tool configuration_. It automatically detects the maximum and minimum values for the attribute.
