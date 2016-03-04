@@ -16,6 +16,6 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 - **[Attribute Status / Color Schemes](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status---Color-Schemes)**
 
-- **Collapsing Vertices**
+- **[Collapses and Filters](https://github.com/gems-uff/prov-viewer/wiki/Collapses-and-Filters)**
 
 - **[Tool Configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration)**
