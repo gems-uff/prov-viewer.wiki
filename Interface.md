@@ -8,7 +8,7 @@
  
 - **Open Config File**: (File Selection) Open the XML file containing the Configuration properties for the tool.
 
-- **Open Graph File**: (File Selection) Open the file containing the graph. Graph files must use the tool's input.xsd format or PROV-N format. Refer to Graph File section for more details.
+- **Open Graph File**: (File Selection) Open the file containing the graph. Graph files must use the tool's input.xsd format or PROV-N format. Refer to [Graph File](https://github.com/gems-uff/prov-viewer/wiki/Graph-File) section for more details.
 
 - **Exit**: Closes the application
 
@@ -68,7 +68,7 @@
 
 - **Collapse Agent**: If the selected vertex belongs to the type of Agent, then collapses all activity vertices linking the agent.
 
-- **Collapse**: Collapse the selected vertices into a single summarized vertex. Refer to the Collapsing Vertices section for more information.
+- **Collapse**: Collapse the selected vertices into a single summarized vertex. Refer to the [Collapses and Filters](https://github.com/gems-uff/prov-viewer/wiki/Collapses-and-Filters) section for more information.
 
 - **Expand**: Remove the collapse operation in the selected vertex.
 
