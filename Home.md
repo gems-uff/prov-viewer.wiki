@@ -2,8 +2,6 @@ Welcome to the Prov-Viewer Wiki and Documentation!
 
 # Prov Viewer's Documentation
 
-- **Introduction**
-
 - **[Installation](https://github.com/gems-uff/prov-viewer/wiki/Installation)**
 
 - **[Interface](https://github.com/gems-uff/prov-viewer/wiki/Interface)**
