@@ -112,7 +112,7 @@ The [Color Scheme](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status
 
 - **restrictedValue**: parameter used by the _Restricted_ property.
 
-- **trafficLightType**: defines the gradient type for the scheme. It can be either **type1 **or **type2**
+- **trafficLightType**: defines the gradient type for the scheme. It can be either [type1](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status---Color-Schemes#type1) or [type2](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status---Color-Schemes#type2)
 
 - **isInverted**: invert the color scheme used in vertices. If TRUE, positive values will be red and negative will be green.
 
