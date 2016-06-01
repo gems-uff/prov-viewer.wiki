@@ -14,6 +14,8 @@ Prov Viewer uses a configuration file to configure the tool in order to understa
 
 The Layout Variables comprise of attributes to configure the tool when using the [Temporal or Spatial layout](https://github.com/gems-uff/prov-viewer/wiki/Graph-Layouts). Currently there are 10 variables in the configuration schema:
 
+- **vertexSize**: This changes the vertex size in the graph (default size is vertexSize = 15)
+
 - **default_layout**: This configures the tool to use the selected layout as the default when starting the tool. Acceptable values: SpatialLayout, TemporalLayout, FRRLayout, FRLayout2, CircleLayout, ISOMLayout, and KKLayout.
 
 - **layoutAxis_X**: The name of the attribute that contains the X coordinate or the longitude when using the Spatial Layout.
@@ -66,6 +68,8 @@ The Edge Type component contains the list of all relationship types in the prove
 
 - **collapsefunction**: the function used to calculate the collapsed edge new value from the original values. The accepted values are SUM or AVERAGE.
 
+- **isInverted**: invert the color scheme used in edges. If TRUE, positive values will be red and negative will be green.
+
 An example using these variables is presented below.
 
 	<edgetype>
@@ -75,6 +79,8 @@ An example using these variables is presented below.
 	   <edgestroke>MEAN</edgestroke>
 
 	   <collapsefunction>SUM</collapsefunction>
+
+	   <isInverted>false</isInverted>
 
 	</edgetype>
 
@@ -106,6 +112,10 @@ The [Color Scheme](https://github.com/gems-uff/prov-viewer/wiki/Attribute-Status
 
 - **restrictedValue**: parameter used by the _Restricted_ property.
 
+- **trafficLightType**: defines the gradient type for the scheme. It can be either **type1 **or **type2**
+
+- **isInverted**: invert the color scheme used in vertices. If TRUE, positive values will be red and negative will be green.
+
 An example using these variables is presented below.
 
 	<colorscheme>
@@ -120,47 +130,44 @@ An example using these variables is presented below.
 
 	   <attribute>Hours</attribute>
 
-	   <class>ActivityInvertedScheme</class>
+	   <class>ActivityScheme</class>
 
 	   <goodvalue>0</goodvalue>
 
 	   <badvalue>16</badvalue>
 
+	   <trafficLightType>type2</trafficLightType>
+
+	   <isInverted>true</isInverted>
+
 	</colorscheme>
 
-Prov Viewer has sixteen different classes available for color schemes that evaluate an attribute and return the vertex color. These classes vary in vertex types (activity or entity) and how the color is calculated. However they are all based on an abstract color scheme class, allowing users to create new schemes. For new schemes, it is necessary to implement two functions (the abstract call and color functions) and place the class in the same folder as the other schemes in order to allow Prov Viewer to automatically identify the scheme and use it when called. The current available schemes are:
+Prov Viewer has twelve different classes available for color schemes that evaluate an attribute and return the vertex color. These classes vary in vertex types (activity or entity) and how the color is calculated. However they are all based on an abstract color scheme class, allowing users to create new schemes. For new schemes, it is necessary to implement two functions (the abstract call and color functions) and place the class in the same folder as the other schemes in order to allow Prov Viewer to automatically identify the scheme and use it when called. The current available schemes are:
 
-1.	ActivityInvertedRestrictedScheme
 
-2.	ActivityInvertedScheme
+1.	ActivityMultiScheme
 
-3.	ActivityMultiScheme
+2.	ActivityRestrictedScheme
 
-4.	ActivityRestrictedScheme
+3.	ActivityScheme
 
-5.	ActivityScheme
+4.	ActivityVectorScheme
 
-6.	ActivityVectorScheme
+5.	DefaultScheme
 
-7.	DefaultScheme
+6.	DefaultVertexColorScheme
 
-8.	DefaultVertexColorScheme
+7.	EntityMultiScheme
 
-9.	EntityInvertedRestrictedScheme
+8.	EntityRestrictedScheme
 
-10.	EntityInvertedScheme
+9.	EntityScheme
 
-11.	EntityMultiScheme
+10.	GraphVisualizationScheme
 
-12.	EntityRestrictedScheme
+11.	ProvScheme
 
-13.	EntityScheme
-
-14.	GraphVisualizationScheme
-
-15.	ProvScheme
-
-16.	VertexPainter
+12.	VertexPainter
 
 
 # Vertex Stroke
