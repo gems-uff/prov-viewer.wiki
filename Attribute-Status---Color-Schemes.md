@@ -3,7 +3,11 @@ The attribute status feature allows different graph visualizations to represent 
 
 # Vertex Color
 
-When selecting the desired attribute, all vertices with the specified status have their colors changed according to their respective values. Prov Viewer adopts the traffic light scale to paint vertices, which indicates the status of the variable using three base colors and their gradients: 
+When selecting the desired attribute, all vertices with the specified status have their colors changed according to their respective values. Prov Viewer adopts the traffic light scale to paint vertices and currently there are two different traffic light schemes available: type 1 and type2.
+
+## type1
+
+The type1 traffic light scheme indicates the status of the variable using three base colors and their gradients: 
 
 - **Red**: Normally represents low or bad values.
 
@@ -15,9 +19,19 @@ When selecting the desired attribute, all vertices with the specified status hav
 
 An example of a color scheme is shown below with values varying from 0 to 10 in an increasing order.
 
- 
-![Traffic Light colors example](https://cloud.githubusercontent.com/assets/5375876/13366969/7ac989b0-dcbd-11e5-91dc-1d0bfa3e5612.png)
+![type 1 traffic Light scheme](https://cloud.githubusercontent.com/assets/5375876/13366969/7ac989b0-dcbd-11e5-91dc-1d0bfa3e5612.png)
 
+## type2
+
+The type2 traffic light scheme indicates the status of the variable using two base colors and their gradients: 
+
+- **White**: Represents the zero and all values near it will tend to white.
+
+- **Green/Red**: Represents values that are far from the zero. Green is used for positive values and Red is used for negative values.
+
+An example of this color scheme is shown below with values varying from 0 to 10 (green) in an increasing order and values from 0 to -10 (red).
+
+![type 2 traffic light color scheme](https://cloud.githubusercontent.com/assets/5375876/15713481/fe2e4eb0-27ec-11e6-90c8-241ad0aa283c.png)
 
 # Color Schemes Configuration
 All color schemes evaluates a single attribute and uses the following parameters (unless specified otherwise):
@@ -33,6 +47,10 @@ All color schemes evaluates a single attribute and uses the following parameters
 
 - **restrictedValue**: parameter used by the _Restricted_ property.
 
+- **trafficLightType**: defines the gradient type for the scheme. It can be either **type1 **or **type2**
+
+- **isInverted**: invert the color scheme used in vertices. If TRUE, positive values will be red and negative will be green.
+
 # Color Schemes Properties
 
 The color schemes properties available in Prov Viewer are described below. A color schema can have more than one property. Please refer to the [Configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#color-schemes) Section for the combinations available in Prov Viewer.
@@ -45,8 +63,6 @@ The color schemes properties available in Prov Viewer are described below. A col
 -  **Entity**: This property will only evaluate vertices from the **Entity** type.
 
 -  **PROV**: This property will paint the graph with the standard PROV colors.
-
--  **Inverted**:  This property inverts the color evaluation. High values uses the **RED** color, while low values are based on the **GREEN** color.
 
 -  **Restricted**: Only colors vertices that respect the **_restrictedAttribute_** and **_restrictedValue_** parameters.
 
