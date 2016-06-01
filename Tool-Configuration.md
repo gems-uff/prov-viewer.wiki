@@ -1,14 +1,16 @@
 Prov Viewer uses a configuration file to configure the tool in order to understand the provenance data semantics and adapt it to the domain peculiarities. This is accomplished by creating a XML file based on the configuration schema of Prov Viewer (config.xsd) . The configuration schema can be divided into five components, which is explained in the following subsections: 
 
-1. Layout Variables
+1. [Layout Variables](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#layout-variables)
 
-2. Edge Type
+2. [Edge Types](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#edge-types)
 
-3. Color Scheme
+3. [Color Schemes](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#color-schemes)
 
-4. Vertex Stroke
+4. [Vertex Stroke](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#vertex-stroke)
 
-5. Activity Color
+5. [Activity Color](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#activity-color)
+
+The tool also has an automatic configuration, which is described in the [Automatic Configuration](https://github.com/gems-uff/prov-viewer/wiki/Tool-Configuration#automatic-configuration) section.
 
 # Layout Variables
 
