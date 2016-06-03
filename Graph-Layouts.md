@@ -1,4 +1,17 @@
-Prov Viewer allows the user to interactively change the graph layout to better visualize the result. We created two provenance graph visualization layouts: temporal and spatial. 
+Prov Viewer allows the user to interactively change the graph layout to better visualize the result. We created two provenance graph visualization layouts besides the existing JUNG layouts: temporal and spatial. 
+
+**JUNG Layouts:**
+
+* Circle
+
+* FRLayout
+
+* FRLayout2
+
+* ISOMLayout
+
+* KKLayout
+
 # Temporal Layout
 
 The temporal layout organizes the graph in a chronological order similar to a timeline (or spreadsheet) for each agent. Thus, each timeline (or line) of the graph groups activities of the same agent and each column in the graph represents the passage of time. This makes easier to know the entity or agent responsible for executing each activity by just looking at the agent responsible for that line. Furthermore, this layout considers the lowest valid temporal value as zero in order to position the entire graph. Invalid temporal values are also considered as zero for the purpose of positioning them in the graph. Furthermore, it is possible to choose the temporal scale among milliseconds, seconds, minutes, hours, days, and weeks. Thus, the graph positions the vertices in the x axis according to the chosen scale. Prov Viewer always assumes that the temporal value is in milliseconds when not using the "xml Gregorian calendar" format. The figure below illustrates an example of our temporal layout, displaying the graph similarly to a spreadsheet and organizing the vertices by their chronological order. Note that now it is much easier to identify the agent responsible for each activity as the leftmost nodes and their chronological order by looking at the activity's placement in the graph. The horizontal position represents the time axis (passage of time) and the vertical position represents the agent axis (the responsible for the activity).
