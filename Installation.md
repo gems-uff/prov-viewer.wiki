@@ -5,7 +5,7 @@ Not supported yet.
 
 2. Extract the .zip file
 
-3. Run the prov-viewer-1.0-SNAPSHOT.jar file
+3. Run the prov-viewer-X.X-SNAPSHOT.jar file
 
 # SWI Prolog
 
