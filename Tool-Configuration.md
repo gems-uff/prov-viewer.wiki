@@ -169,7 +169,6 @@ Prov Viewer has twelve different classes available for color schemes that evalua
 
 11.	ProvScheme
 
-12.	VertexPainter
 
 
 # Vertex Stroke
